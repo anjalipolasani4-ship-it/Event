@@ -1,0 +1,49 @@
+:root {
+  --navy: #0f1f3d;
+  --navy-l: #1a3260;
+  --gold: #e8b84b;
+  --gold-l: #f5d07a;
+  --gold-d: #c49a2a;
+  --cream: #faf8f3;
+  --white: #ffffff;
+  --gray: #f0f2f5;
+  --gray-m: #dde1e9;
+  --gray-d: #8892a4;
+  --green: #2e9e6b;
+  --red: #e05252;
+  --blue: #3b82f6;
+  --purple: #8b5cf6;
+  --pink: #ec4899;
+  --orange: #f97316;
+  --teal: #10b981;
+  --amber: #f59e0b;
+  --shadow: 0 4px 24px rgba(15, 31, 61, 0.08);
+  --shadow-lg: 0 12px 48px rgba(15, 31, 61, 0.14);
+  --r: 0.9rem;
+  --r-lg: 1.4rem;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--cream);
+  color: var(--navy);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--gray-m); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gray-d); }
+
+button { cursor: pointer; font-family: 'Outfit', sans-serif; }
+input, textarea, select { font-family: 'Outfit', sans-serif; }
+a { text-decoration: none; color: inherit; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0,0,0,0); white-space: nowrap; border-width: 0;
+}
